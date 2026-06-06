@@ -116,7 +116,7 @@ Traditional strategy game implementation with:
 
 ---
 
-### 💭 Favorite Quote
+### 💭 Quote
 
 > "Success is the result of small efforts repeated day in and day out."
 
