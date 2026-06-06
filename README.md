@@ -74,21 +74,6 @@ An AI-powered trading platform featuring:
 
 ---
 
-### 🏗️ Aditi Enterprises Website
-
-Business website for construction materials.
-
-Features:
-
-* Product showcase
-* Contact forms
-* Responsive design
-* Business information management
-
-**Tech:** React, Node.js, MongoDB
-
----
-
 ### 🎮 Bagh-Chal Game
 
 Traditional strategy game implementation with:
@@ -104,16 +89,9 @@ Traditional strategy game implementation with:
 
 ## 📈 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true" />
-</p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact" />
+  <img src="https://streak-stats.demolab.com?user=vivek8271&theme=radical" />
 </p>
 
 ---
@@ -131,10 +109,10 @@ Traditional strategy game implementation with:
 
 ## 📫 Connect With Me
 
-* 📧 Email: [your-email@example.com](mailto:your-email@example.com)
-* 💼 LinkedIn: https://linkedin.com/in/your-profile
-* 🌐 Portfolio: https://your-portfolio.com
-* 🐙 GitHub: https://github.com/your-username
+* 📧 Email: [vivekkumar37904@gmail.com](mailto:vivekkumar37904@gmail.com)
+* 💼 LinkedIn: https://linkedin.com/in/vivek-kumar-6436bb33b
+* 🌐 Portfolio: https://vivekwebdev.vercel.app
+* 🐙 GitHub: https://github.com/vivek8271
 
 ---
 
